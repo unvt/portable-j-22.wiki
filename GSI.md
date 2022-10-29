@@ -1,0 +1,1 @@
+[Geospatial Information Authority of Japan](https://www.gsi.go.jp/ENGLISH/index.html)
