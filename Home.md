@@ -7,5 +7,6 @@ Welcome to the portable-j-22 wiki!
 - [[software specifications]]
 - [[host names]]
 - [[settings]]
+- [[about this project]]
 
 
