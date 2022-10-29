@@ -5,4 +5,6 @@ Welcome to the portable-j-22 wiki!
 - [[hardware specifications]]
 - [[software specifications]]
 - [[host names]]
+- [[settings]]
+
 
