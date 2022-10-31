@@ -1,9 +1,9 @@
 - `j2200` @smellman
-- `j2201`
-- `j2202`
-- `j2203`
-- `j2204`
-- `j2205`
+- `j2201` Karen-san
+- `j2202` Abdul-san
+- `j2203` Rakib-san
+- `j2204` Mihiret-san
+- `j2205` Aibek-san
 - `j2206`
 - `j2207`
 - `j2208`
