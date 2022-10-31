@@ -11,6 +11,6 @@
 - `j2210`
 - `j2211`
 - `j2212`
-- `j2220` @hfu
+- `j2213` @hfu
 
 You can probably access the host by `ssh pi@j22xx`, `ssh pi@j22xx.local`, or `ssh pi@j22xx.lan` depending on the Wi-Fi router configurations. Otherwise, we need to use the IP address. 
